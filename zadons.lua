@@ -1,0 +1,1 @@
+local samp = require 'lib.samp.events'
