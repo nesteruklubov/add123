@@ -22,6 +22,8 @@ function sampev.onCreateActor(actorId, skinId, position, rotation, health)
         moveUnderground(position)
         return {actorId, skinId, position, rotation, health}
     end
+
+    hiddenActors[actorId] = nil
 end
 
 function sampev.onDestroyActor(actorId)
@@ -41,6 +43,8 @@ function sampev.onPlayerStreamIn(playerId, team, model, position, rotation, colo
         moveUnderground(position)
         return {playerId, team, model, position, rotation, color, fightingStyle}
     end
+
+    hiddenPlayers[playerId] = nil
 end
 
 function sampev.onPlayerStreamOut(playerId)
